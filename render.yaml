@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: usc-live-ticket-dashboard
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: DASHBOARD_DB_PATH
+        value: /opt/render/project/src/data/dashboard.db
